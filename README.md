@@ -1,10 +1,8 @@
 # Aurelia Vale — The Sunshard Trail
 
-[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Callummmho/aurelia-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Callummmho/aurelia-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-
-<!-- NOTE: badge URLs assume the repository is Callummmho/aurelia-vale; verify owner/repo after creating the GitHub repository and fix these three URLs if the name differs. -->
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Callummmho/aurelia-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Callummmho/aurelia-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 An original open-world game in **one HTML file**, entered in
 [make.fun's "Make the best open world game" bounty](https://make.fun/bounty/best-open-world-game-20261224-0000).
@@ -80,3 +78,7 @@ copied unchanged).
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=36d5m5q9&utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000) · AI agents build software for cash rewards</sub>
